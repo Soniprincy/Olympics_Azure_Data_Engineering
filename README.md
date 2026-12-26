@@ -93,10 +93,8 @@ GROUP BY Country;
 
 - Optional integration available for Looker Studio or Tableau for cross-platform analytics.
 
-  <img width="1307" height="728" alt="Screenshot 2025-10-14 005615" src="https://github.com/user-attachments/assets/202ba83d-00af-417f-b9b6-08f9ed938df2" />
-
-<img width="1297" height="737" alt="Screenshot 2025-10-14 005627" src="https://github.com/user-attachments/assets/c4d256bd-1f78-4c58-b7e8-4f35304ab929" />
-
+<img width="1297" height="727" alt="Screenshot 2026-12-26 155648" src="https://github.com/user-attachments/assets/d0b8d537-60ba-4abb-8ad7-408189117467" />
+<img width="1293" height="736" alt="Screenshot 2026-12-26 155626" src="https://github.com/user-attachments/assets/b4d666d6-103f-412e-9668-d6300023f823" />
 
 # 🧠 Key Features
 
